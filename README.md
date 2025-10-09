@@ -45,3 +45,8 @@ This repository contains clean cut python files for running/testing by yourself 
 |----------|--------|
 | ptq_nn.py | python main.py --save_model=True |
 | ptq_llm.py | python main.py --model_name=distilgpt2 --calib_samples=200 --seq_len=128 |
+
+## Quantization Papers
+A Survey of Quantization Methods for Efficient Neural Network Inference: https://arxiv.org/abs/2103.13630
+
+A White Paper on Neural Network Quantization: https://arxiv.org/abs/2106.08295
